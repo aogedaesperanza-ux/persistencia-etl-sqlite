@@ -1,0 +1,10 @@
+# Bases de datos locales generadas en ejecución
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de datos crudos y caché
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.env
